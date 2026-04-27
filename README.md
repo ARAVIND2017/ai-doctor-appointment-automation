@@ -137,4 +137,11 @@ It reduces manual effort by enabling real-time booking, payment processing, and 
 - Keep all tokens and keys secure  
 
 ---
+## Resources
+
+Google Sheets (Data Storage):  
+https://docs.google.com/spreadsheets/d/11a9mArKlD1UDUIoDX4AFJjQAkUs2O0CZ0zCIhiiScSg/edit?usp=sharing  
+
+Project Documentation:  
+https://docs.google.com/document/d/1oSvIZ-T6AKsYqZ1H15hhRGCPohJDldhQ7RX3fYdvbl4/edit?tab=t.0  
 
